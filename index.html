@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>SaaviGenAI</h1>
+    
+    <div style="height: 2000px;"></div> <div id="chat-bubble">C</div>
+
+    <div id="chat-window" class="hidden">
+        <div class="chat-header">
+            <h3>SaaviGenAI Assistant</h3>
+            <button id="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages">
+            <div class="message assistant">Hello! How can I help you today?</div>
+        </div>
+        <form id="chat-form">
+            <input type="text" id="chat-input" placeholder="Ask a question..." autocomplete="off" required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
